@@ -1,0 +1,9 @@
+// Build settings shared by everyone. Put your own signing team, bundle ID and copyright in
+// Local.xcconfig next to this file (git ignores it), for example:
+//   DEVELOPMENT_TEAM = ABCDE12345
+//   PRODUCT_BUNDLE_IDENTIFIER = com.yourname.matrixrain
+PRODUCT_BUNDLE_IDENTIFIER = io.github.wanli-go.matrixrain
+MR_COPYRIGHT = © 2026 PandaEMOnium.
+DEVELOPMENT_TEAM =
+
+#include? "Local.xcconfig"

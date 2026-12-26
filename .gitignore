@@ -1,0 +1,5 @@
+build/
+MatrixRain.xcodeproj/
+Local.xcconfig
+store/
+.DS_Store
